@@ -68,7 +68,7 @@ The interactive data engineering and cloud analytics compute sector is estimated
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
 - **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Apache-2.0 ultra-fast open-source column-oriented OLAP database delivering real-time sub-second analytical queries over billions of rows and S3 Parquet data lakes.
